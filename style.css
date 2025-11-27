@@ -1,0 +1,124 @@
+/* 1. Reset Básico e Fontes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif; /* Fonte profissional */
+    background: linear-gradient(135deg, #4a69bd 0%, #6c7bff 100%); /* Fundo degradê */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* 2. Estilo do Contêiner Principal */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3); /* Sombra mais destacada */
+    width: 100%;
+    max-width: 450px; 
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+/* 3. Estilo dos Inputs */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s;
+}
+
+/* Estilo para os ícones */
+.input-group label i {
+    color: #4a69bd; 
+    margin-right: 8px; 
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Foco profissional (acessibilidade e design) */
+input[type="number"]:focus {
+    border-color: #6c7bff; 
+    box-shadow: 0 0 0 3px rgba(108, 123, 255, 0.3); /* Anel de foco suave */
+    outline: none;
+}
+
+/* 4. Estilo do Botão */
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #6c7bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #5a69e3;
+}
+
+button:active {
+    transform: scale(0.98); 
+}
+
+/* 5. Estilo da Área de Resultado */
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 30px 0;
+}
+
+#resultado {
+    min-height: 70px; 
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    line-height: 1.5;
+    font-weight: 600;
+    /* Adiciona uma transição para a mudança de cor do JS ser suave */
+    transition: background-color 0.5s ease;
+    border: 1px solid #eee; /* Borda sutil para dar acabamento */
+}
+
+/* 6. Responsividade (para telas menores) */
+@media (max-width: 500px) {
+    .container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 1.5em;
+    }
+}
